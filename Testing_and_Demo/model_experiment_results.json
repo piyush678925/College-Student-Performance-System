@@ -1,0 +1,8 @@
+{
+  "test_records": 70,
+  "random_forest_mae": 19.9,
+  "baseline_mae": 17.83,
+  "random_forest_r2": -0.226,
+  "baseline_r2": -0.001,
+  "note": "Synthetic data; results are not evidence of real-world predictive performance."
+}

@@ -1,0 +1,351 @@
+student_id,subject,attendance_percent,t1_marks_out_of_30,t2_marks_out_of_30,assignment_marks_out_of_10,final_marks_percent
+ST001,Mathematics,90,8,,0,51
+ST001,Programming,64,9,26.0,1,95
+ST001,Database Management,77,6,7.0,0,49
+ST001,Computer Networks,82,24,22.0,0,89
+ST001,Operating Systems,76,12,,7,20
+ST001,AI and Machine Learning,98,30,,2,63
+ST001,Software Engineering,67,9,,3,33
+ST002,Mathematics,55,17,,1,97
+ST002,Programming,66,30,,0,88
+ST002,Database Management,57,17,,1,100
+ST002,Computer Networks,89,16,11.0,9,25
+ST002,Operating Systems,92,12,7.0,4,32
+ST002,AI and Machine Learning,74,13,,7,40
+ST002,Software Engineering,73,16,,3,29
+ST003,Mathematics,88,25,22.0,2,40
+ST003,Programming,79,17,25.0,4,61
+ST003,Database Management,99,29,12.0,0,60
+ST003,Computer Networks,75,13,,1,47
+ST003,Operating Systems,91,20,,6,38
+ST003,AI and Machine Learning,66,9,,3,94
+ST003,Software Engineering,77,23,16.0,6,37
+ST004,Mathematics,82,20,29.0,1,34
+ST004,Programming,59,25,,2,96
+ST004,Database Management,54,17,,6,87
+ST004,Computer Networks,66,22,26.0,0,88
+ST004,Operating Systems,98,13,15.0,10,57
+ST004,AI and Machine Learning,77,10,,7,84
+ST004,Software Engineering,98,10,,8,84
+ST005,Mathematics,88,11,16.0,2,89
+ST005,Programming,99,21,,0,82
+ST005,Database Management,51,8,,5,50
+ST005,Computer Networks,53,12,7.0,9,82
+ST005,Operating Systems,54,29,29.0,8,36
+ST005,AI and Machine Learning,92,20,,8,87
+ST005,Software Engineering,88,18,22.0,3,59
+ST006,Mathematics,75,26,,10,86
+ST006,Programming,78,8,12.0,3,63
+ST006,Database Management,51,23,12.0,8,20
+ST006,Computer Networks,54,27,6.0,10,28
+ST006,Operating Systems,52,15,21.0,1,55
+ST006,AI and Machine Learning,92,20,22.0,3,93
+ST006,Software Engineering,86,20,,3,72
+ST007,Mathematics,62,8,,1,65
+ST007,Programming,77,18,28.0,7,32
+ST007,Database Management,53,17,30.0,5,51
+ST007,Computer Networks,62,11,19.0,8,74
+ST007,Operating Systems,61,13,12.0,7,76
+ST007,AI and Machine Learning,85,8,25.0,0,31
+ST007,Software Engineering,98,12,,2,81
+ST008,Mathematics,63,17,,0,20
+ST008,Programming,74,13,,7,91
+ST008,Database Management,92,27,9.0,7,57
+ST008,Computer Networks,63,6,28.0,9,60
+ST008,Operating Systems,53,6,20.0,9,27
+ST008,AI and Machine Learning,82,7,7.0,2,50
+ST008,Software Engineering,75,8,12.0,9,99
+ST009,Mathematics,55,18,,10,53
+ST009,Programming,63,26,,5,70
+ST009,Database Management,58,26,,10,60
+ST009,Computer Networks,98,7,19.0,0,29
+ST009,Operating Systems,84,11,13.0,8,64
+ST009,AI and Machine Learning,54,12,14.0,5,76
+ST009,Software Engineering,84,27,24.0,4,90
+ST010,Mathematics,69,26,,1,34
+ST010,Programming,56,28,,8,56
+ST010,Database Management,88,11,,5,84
+ST010,Computer Networks,81,13,,0,55
+ST010,Operating Systems,52,5,29.0,5,53
+ST010,AI and Machine Learning,60,28,,7,91
+ST010,Software Engineering,50,8,27.0,1,89
+ST011,Mathematics,52,16,22.0,9,75
+ST011,Programming,58,6,16.0,4,65
+ST011,Database Management,63,26,26.0,3,65
+ST011,Computer Networks,99,22,24.0,6,50
+ST011,Operating Systems,60,30,18.0,2,42
+ST011,AI and Machine Learning,97,15,30.0,6,54
+ST011,Software Engineering,60,30,17.0,1,80
+ST012,Mathematics,64,11,,7,49
+ST012,Programming,64,5,,10,62
+ST012,Database Management,67,7,,4,88
+ST012,Computer Networks,71,5,13.0,1,94
+ST012,Operating Systems,66,6,,1,64
+ST012,AI and Machine Learning,96,30,18.0,5,69
+ST012,Software Engineering,86,11,,4,20
+ST013,Mathematics,83,30,26.0,8,66
+ST013,Programming,77,7,,10,35
+ST013,Database Management,96,14,,8,61
+ST013,Computer Networks,75,27,22.0,4,44
+ST013,Operating Systems,76,26,26.0,6,98
+ST013,AI and Machine Learning,86,14,22.0,6,58
+ST013,Software Engineering,68,11,,6,79
+ST014,Mathematics,78,19,,10,41
+ST014,Programming,92,7,,4,31
+ST014,Database Management,98,12,14.0,10,45
+ST014,Computer Networks,59,5,,0,98
+ST014,Operating Systems,99,7,18.0,7,69
+ST014,AI and Machine Learning,81,17,9.0,3,33
+ST014,Software Engineering,99,18,,3,26
+ST015,Mathematics,85,12,19.0,1,79
+ST015,Programming,92,21,,8,76
+ST015,Database Management,89,28,,8,40
+ST015,Computer Networks,97,20,13.0,7,55
+ST015,Operating Systems,99,29,20.0,8,55
+ST015,AI and Machine Learning,78,7,,4,62
+ST015,Software Engineering,70,22,9.0,1,49
+ST016,Mathematics,74,27,27.0,2,28
+ST016,Programming,76,18,,5,73
+ST016,Database Management,53,11,17.0,6,93
+ST016,Computer Networks,74,20,,0,69
+ST016,Operating Systems,76,22,30.0,8,82
+ST016,AI and Machine Learning,64,13,20.0,6,69
+ST016,Software Engineering,71,26,,10,41
+ST017,Mathematics,79,9,22.0,9,70
+ST017,Programming,87,23,5.0,10,74
+ST017,Database Management,58,19,,2,68
+ST017,Computer Networks,70,11,,7,68
+ST017,Operating Systems,67,29,13.0,6,80
+ST017,AI and Machine Learning,51,28,,8,48
+ST017,Software Engineering,91,7,6.0,10,51
+ST018,Mathematics,62,5,9.0,9,36
+ST018,Programming,80,26,23.0,1,79
+ST018,Database Management,94,13,10.0,5,40
+ST018,Computer Networks,69,8,,9,93
+ST018,Operating Systems,93,17,27.0,6,29
+ST018,AI and Machine Learning,87,27,12.0,10,58
+ST018,Software Engineering,93,24,30.0,1,64
+ST019,Mathematics,84,18,16.0,10,84
+ST019,Programming,91,15,,0,33
+ST019,Database Management,77,16,19.0,10,75
+ST019,Computer Networks,61,28,,8,98
+ST019,Operating Systems,84,29,,7,95
+ST019,AI and Machine Learning,67,15,,3,77
+ST019,Software Engineering,65,29,,7,63
+ST020,Mathematics,51,20,,5,47
+ST020,Programming,72,30,,4,96
+ST020,Database Management,94,13,5.0,8,30
+ST020,Computer Networks,65,28,20.0,6,80
+ST020,Operating Systems,91,27,19.0,7,31
+ST020,AI and Machine Learning,68,12,27.0,6,59
+ST020,Software Engineering,92,23,,5,74
+ST021,Mathematics,97,22,,5,54
+ST021,Programming,69,13,8.0,3,60
+ST021,Database Management,57,28,29.0,8,44
+ST021,Computer Networks,63,28,,7,32
+ST021,Operating Systems,62,14,16.0,3,58
+ST021,AI and Machine Learning,50,27,,8,25
+ST021,Software Engineering,53,22,27.0,4,82
+ST022,Mathematics,56,5,,9,81
+ST022,Programming,78,15,,2,81
+ST022,Database Management,57,7,20.0,6,93
+ST022,Computer Networks,90,26,9.0,0,92
+ST022,Operating Systems,69,7,,3,97
+ST022,AI and Machine Learning,88,30,,9,77
+ST022,Software Engineering,78,14,,9,92
+ST023,Mathematics,89,6,28.0,9,46
+ST023,Programming,90,11,26.0,4,40
+ST023,Database Management,65,10,7.0,8,20
+ST023,Computer Networks,76,19,,9,24
+ST023,Operating Systems,64,14,,4,29
+ST023,AI and Machine Learning,93,12,30.0,4,74
+ST023,Software Engineering,57,22,25.0,3,54
+ST024,Mathematics,59,7,,0,96
+ST024,Programming,97,23,19.0,4,79
+ST024,Database Management,94,14,,6,76
+ST024,Computer Networks,55,24,,0,97
+ST024,Operating Systems,66,5,12.0,1,54
+ST024,AI and Machine Learning,86,6,,2,55
+ST024,Software Engineering,61,23,,6,31
+ST025,Mathematics,80,16,,6,33
+ST025,Programming,60,15,,6,56
+ST025,Database Management,92,17,,8,31
+ST025,Computer Networks,70,13,,5,85
+ST025,Operating Systems,50,26,,8,26
+ST025,AI and Machine Learning,62,21,,5,100
+ST025,Software Engineering,78,29,,0,90
+ST026,Mathematics,58,14,,7,35
+ST026,Programming,51,25,30.0,9,40
+ST026,Database Management,69,22,,0,31
+ST026,Computer Networks,64,8,8.0,7,83
+ST026,Operating Systems,95,14,,8,73
+ST026,AI and Machine Learning,80,20,19.0,3,69
+ST026,Software Engineering,62,24,28.0,8,28
+ST027,Mathematics,67,29,,6,20
+ST027,Programming,68,28,,4,39
+ST027,Database Management,78,22,,7,90
+ST027,Computer Networks,98,22,,6,44
+ST027,Operating Systems,94,12,17.0,9,72
+ST027,AI and Machine Learning,52,15,,7,69
+ST027,Software Engineering,92,30,,10,24
+ST028,Mathematics,58,21,15.0,9,76
+ST028,Programming,56,21,5.0,7,72
+ST028,Database Management,91,9,,1,63
+ST028,Computer Networks,89,27,25.0,6,62
+ST028,Operating Systems,93,22,,6,89
+ST028,AI and Machine Learning,52,24,,1,49
+ST028,Software Engineering,97,7,8.0,6,76
+ST029,Mathematics,60,27,5.0,4,61
+ST029,Programming,100,6,,4,75
+ST029,Database Management,59,12,18.0,8,41
+ST029,Computer Networks,61,7,17.0,9,83
+ST029,Operating Systems,87,9,,3,78
+ST029,AI and Machine Learning,66,26,,0,56
+ST029,Software Engineering,93,22,,2,64
+ST030,Mathematics,87,14,,10,78
+ST030,Programming,69,11,20.0,6,50
+ST030,Database Management,74,23,,5,57
+ST030,Computer Networks,51,26,13.0,6,92
+ST030,Operating Systems,93,29,,0,56
+ST030,AI and Machine Learning,99,30,,3,48
+ST030,Software Engineering,90,11,13.0,9,100
+ST031,Mathematics,56,25,,10,76
+ST031,Programming,52,23,28.0,5,31
+ST031,Database Management,68,15,10.0,6,36
+ST031,Computer Networks,100,22,,5,41
+ST031,Operating Systems,66,20,,4,34
+ST031,AI and Machine Learning,79,7,29.0,2,70
+ST031,Software Engineering,85,16,,1,21
+ST032,Mathematics,66,22,,1,53
+ST032,Programming,87,17,16.0,10,49
+ST032,Database Management,80,5,,9,98
+ST032,Computer Networks,64,25,,1,58
+ST032,Operating Systems,91,18,9.0,1,24
+ST032,AI and Machine Learning,69,20,8.0,1,88
+ST032,Software Engineering,58,17,,7,95
+ST033,Mathematics,97,28,18.0,2,82
+ST033,Programming,89,18,,4,47
+ST033,Database Management,78,19,16.0,3,67
+ST033,Computer Networks,84,25,,5,55
+ST033,Operating Systems,62,8,7.0,7,96
+ST033,AI and Machine Learning,51,6,12.0,5,92
+ST033,Software Engineering,63,7,11.0,8,49
+ST034,Mathematics,71,29,30.0,2,55
+ST034,Programming,59,9,13.0,8,34
+ST034,Database Management,92,5,,2,50
+ST034,Computer Networks,87,15,,0,26
+ST034,Operating Systems,58,28,21.0,6,28
+ST034,AI and Machine Learning,80,19,21.0,5,77
+ST034,Software Engineering,82,12,,9,78
+ST035,Mathematics,91,5,,0,74
+ST035,Programming,93,8,,7,29
+ST035,Database Management,55,15,9.0,9,36
+ST035,Computer Networks,67,24,,10,68
+ST035,Operating Systems,88,21,,4,32
+ST035,AI and Machine Learning,100,27,25.0,1,75
+ST035,Software Engineering,78,12,,6,71
+ST036,Mathematics,76,28,,1,60
+ST036,Programming,92,13,,5,28
+ST036,Database Management,55,7,18.0,1,67
+ST036,Computer Networks,58,22,,0,35
+ST036,Operating Systems,76,16,,10,26
+ST036,AI and Machine Learning,68,24,16.0,4,93
+ST036,Software Engineering,82,11,,2,48
+ST037,Mathematics,56,16,16.0,8,55
+ST037,Programming,86,12,22.0,6,97
+ST037,Database Management,92,27,5.0,4,54
+ST037,Computer Networks,94,29,,4,20
+ST037,Operating Systems,61,9,,9,28
+ST037,AI and Machine Learning,59,28,5.0,10,87
+ST037,Software Engineering,63,17,,6,40
+ST038,Mathematics,73,14,29.0,5,26
+ST038,Programming,59,10,6.0,9,54
+ST038,Database Management,78,26,,6,73
+ST038,Computer Networks,67,11,,8,75
+ST038,Operating Systems,57,14,,10,87
+ST038,AI and Machine Learning,92,14,,0,96
+ST038,Software Engineering,53,5,14.0,3,37
+ST039,Mathematics,98,13,15.0,4,20
+ST039,Programming,81,28,10.0,6,68
+ST039,Database Management,84,27,,3,29
+ST039,Computer Networks,75,28,18.0,0,78
+ST039,Operating Systems,54,15,,9,73
+ST039,AI and Machine Learning,68,8,,6,41
+ST039,Software Engineering,89,19,,5,33
+ST040,Mathematics,65,18,17.0,9,70
+ST040,Programming,69,28,,5,41
+ST040,Database Management,54,21,8.0,10,64
+ST040,Computer Networks,72,28,9.0,10,33
+ST040,Operating Systems,59,13,10.0,3,29
+ST040,AI and Machine Learning,61,29,,10,92
+ST040,Software Engineering,98,23,,7,100
+ST041,Mathematics,70,9,,7,76
+ST041,Programming,90,14,23.0,4,65
+ST041,Database Management,82,7,,4,24
+ST041,Computer Networks,53,16,7.0,4,98
+ST041,Operating Systems,88,21,19.0,6,77
+ST041,AI and Machine Learning,86,25,,3,84
+ST041,Software Engineering,59,6,,7,30
+ST042,Mathematics,82,25,6.0,2,76
+ST042,Programming,78,21,24.0,8,66
+ST042,Database Management,73,14,,6,96
+ST042,Computer Networks,53,30,,10,28
+ST042,Operating Systems,71,8,,8,56
+ST042,AI and Machine Learning,66,28,24.0,10,62
+ST042,Software Engineering,55,23,,10,59
+ST043,Mathematics,91,27,17.0,10,96
+ST043,Programming,95,7,,4,62
+ST043,Database Management,58,26,21.0,10,74
+ST043,Computer Networks,82,16,,0,43
+ST043,Operating Systems,63,15,11.0,7,37
+ST043,AI and Machine Learning,59,7,30.0,4,84
+ST043,Software Engineering,99,22,,8,99
+ST044,Mathematics,58,24,9.0,6,43
+ST044,Programming,94,29,30.0,9,76
+ST044,Database Management,52,18,26.0,5,76
+ST044,Computer Networks,89,14,12.0,7,59
+ST044,Operating Systems,100,20,,3,79
+ST044,AI and Machine Learning,99,14,,6,40
+ST044,Software Engineering,62,30,,9,26
+ST045,Mathematics,91,20,22.0,5,86
+ST045,Programming,57,14,29.0,1,54
+ST045,Database Management,78,21,18.0,2,48
+ST045,Computer Networks,78,16,18.0,0,70
+ST045,Operating Systems,82,16,17.0,3,67
+ST045,AI and Machine Learning,64,5,,5,38
+ST045,Software Engineering,58,6,20.0,4,80
+ST046,Mathematics,78,24,7.0,0,52
+ST046,Programming,63,9,,8,34
+ST046,Database Management,99,14,14.0,3,26
+ST046,Computer Networks,65,18,,10,28
+ST046,Operating Systems,57,20,22.0,9,100
+ST046,AI and Machine Learning,82,23,27.0,3,57
+ST046,Software Engineering,77,5,16.0,9,93
+ST047,Mathematics,76,10,26.0,10,87
+ST047,Programming,73,7,22.0,8,69
+ST047,Database Management,80,6,,10,52
+ST047,Computer Networks,97,5,30.0,5,64
+ST047,Operating Systems,65,28,25.0,10,94
+ST047,AI and Machine Learning,97,29,9.0,5,65
+ST047,Software Engineering,84,15,,10,81
+ST048,Mathematics,90,10,,2,24
+ST048,Programming,68,11,30.0,0,25
+ST048,Database Management,70,14,,8,52
+ST048,Computer Networks,52,29,,10,65
+ST048,Operating Systems,99,6,,10,35
+ST048,AI and Machine Learning,73,18,,6,69
+ST048,Software Engineering,71,10,,7,67
+ST049,Mathematics,83,13,,1,30
+ST049,Programming,77,24,,2,61
+ST049,Database Management,56,7,,5,59
+ST049,Computer Networks,78,24,,6,64
+ST049,Operating Systems,78,6,,5,55
+ST049,AI and Machine Learning,90,30,,0,66
+ST049,Software Engineering,82,30,10.0,10,38
+ST050,Mathematics,88,26,6.0,7,28
+ST050,Programming,65,29,,10,69
+ST050,Database Management,86,6,,9,67
+ST050,Computer Networks,73,19,23.0,1,87
+ST050,Operating Systems,73,17,,5,51
+ST050,AI and Machine Learning,57,5,,2,91
+ST050,Software Engineering,57,13,,4,47

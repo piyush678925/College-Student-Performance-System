@@ -1,0 +1,44 @@
+{
+  "students": [
+    {
+      "id": "ST001",
+      "name": "Test students"
+    }
+  ],
+  "subjects": [
+    "Mathematics",
+    "Mathmatics"
+  ],
+  "records": [
+    {
+      "studentId": "ST001",
+      "subject": "Mathematics",
+      "assessmentMarks": {
+        "a_mvfnmy4j_2wbaf9": 20,
+        "a_mvfnmy4h_pb436a": 22,
+        "a_mvfnmy4i_ner5yj": 8
+      },
+      "attendance": 75
+    }
+  ],
+  "assessmentTypes": [
+    {
+      "subject": "Mathematics",
+      "name": "Mid semester",
+      "max": 25,
+      "id": "a_mvfnmy4j_2wbaf9"
+    },
+    {
+      "id": "a_mvfnmy4h_pb436a",
+      "subject": "Mathematics",
+      "name": "T1",
+      "max": 30
+    },
+    {
+      "id": "a_mvfnmy4i_ner5yj",
+      "subject": "Mathematics",
+      "name": "Assignment",
+      "max": 10
+    }
+  ]
+}

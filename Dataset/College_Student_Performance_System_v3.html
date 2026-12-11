@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Student Performance System</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f5f9;color:#202938}
+header{background:#17365d;color:white;padding:20px}
+header h2{margin:0 0 6px}
+header p{margin:0;color:#dbeafe}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px;background:white}
+button{border:0;border-radius:6px;padding:11px 14px;background:#2457a7;color:white;cursor:pointer}
+nav button{background:#e5ebf5;color:#17365d}
+nav button.active{background:#17365d;color:white}
+main{max-width:1000px;margin:auto;padding:18px}
+.panel{background:white;border-radius:10px;padding:18px;margin-bottom:15px;box-shadow:0 2px 8px #0000000b}
+h3{margin-top:0}
+label{display:block;font-size:14px;margin:12px 0 5px}
+input,select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:6px;background:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.stat{background:#eef4ff;padding:15px;border-radius:8px}
+.stat strong{font-size:25px;display:block;margin-top:7px}
+.hidden{display:none}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:9px;border-bottom:1px solid #e2e8f0;text-align:left;font-size:14px}
+.tablewrap{overflow-x:auto}
+.note{color:#64748b;font-size:13px;line-height:1.5}
+.danger{background:#a52a2a}
+</style>
+</head>
+<body>
+<header>
+<h2>College Student Performance System</h2>
+<p>Teacher dashboard and academic record management</p>
+</header>
+<nav id="nav">
+<button class="active" data-page="dashboard">Dashboard</button>
+<button data-page="students">Students</button>
+<button data-page="subjects">Subject Setup</button>
+<button data-page="assessmentSetup">Assessment Setup</button>
+<button data-page="marks">Marks Entry</button>
+<button data-page="analysis">Performance Analysis</button>
+<button data-page="backup">Backup & Restore</button>
+</nav>
+<main>
+<section id="dashboard" class="page">
+<div class="panel">
+<h3>Dashboard</h3>
+<p>Manage student records, assessment marks and academic performance.</p>
+<div class="stats">
+<div class="stat">Students<strong id="studentCount">0</strong></div>
+<div class="stat">Subjects<strong id="subjectCount">0</strong></div>
+<div class="stat">Records<strong id="recordCount">0</strong></div>
+</div>
+</div>
+<div class="panel">
+<h3>Getting started</h3>
+<p>1. Add students.</p>
+<p>2. Configure your subjects.</p>
+<p>3. Enter marks as assessments take place.</p>
+<p>4. Review available subject-wise performance summaries.</p>
+<p class="note">This is an early prototype. It does not yet make validated machine-learning predictions.</p>
+</div>
+</section>
+
+<section id="students" class="page hidden">
+<div class="panel">
+<h3>Student Management</h3>
+<div class="grid">
+<div><label>Student ID</label><input id="sid" placeholder="e.g. ST001"></div>
+<div><label>Student Name</label><input id="sname" placeholder="Enter student name"></div>
+</div>
+<p><button id="addStudent">Save Student</button></p>
+</div>
+<div class="panel"><h3>Student List</h3><div id="studentTable"></div></div>
+</section>
+
+
+<section id="assessmentSetup" class="page hidden">
+<div class="panel">
+<h3>Subject Assessment Setup</h3>
+<label>Subject</label>
+<select id="setupSubject"></select>
+<label>Assessment name</label>
+<input id="assessmentName" placeholder="e.g. Mid-Semester Test">
+<label>Maximum marks</label>
+<input id="assessmentMax" type="number" min="1" placeholder="e.g. 25">
+<p><button id="addAssessment">Add Assessment Type</button></p>
+<div id="assessmentList"></div>
+<p class="note">Assessment definitions are saved in this browser. Marks Entry will be connected to these definitions in the next update.</p>
+</div>
+</section>
+<section id="subjects" class="page hidden">
+<div class="panel">
+<h3>Subject Setup</h3>
+<label>Subject Name</label><input id="subjectName" placeholder="e.g. Database Management">
+<p><button id="addSubject">Add Subject</button></p>
+<p class="note">Add the subjects used by your course. Assessment maximum marks will be configurable in a later step.</p>
+</div>
+<div class="panel"><h3>Configured Subjects</h3><div id="subjectList"></div></div>
+</section>
+
+<section id="marks" class="page hidden">
+<div class="panel">
+<h3>Assessment Marks Entry</h3>
+<label>Student</label><select id="markStudent"></select>
+<label>Subject</label><select id="markSubject"></select>
+<div class="grid">
+<div><label>T1 marks (out of 30)</label><input id="t1" type="number" min="0" max="30" placeholder="Leave blank if not held"></div>
+<div><label>T2 marks (out of 30)</label><input id="t2" type="number" min="0" max="30" placeholder="Leave blank if not held"></div>
+<div><label>Assignment (out of 10)</label><input id="assignment" type="number" min="0" max="10" placeholder="Leave blank if not held"></div>
+<div><label>Practical marks</label><input id="practical" type="number" min="0" placeholder="Leave blank if not held"></div>
+<div><label>Attendance percentage</label><input id="attendance" type="number" min="0" max="100" placeholder="0–100"></div>
+</div>
+<p><button id="saveMarks">Save Assessment Record</button></p>
+<p class="note">Blank assessments remain blank; they are not treated as zero. This prototype currently uses fixed T1, T2 and assignment maximum marks.</p>
+</div>
+</section>
+
+<section id="analysis" class="page hidden">
+<div class="panel">
+<h3>Performance Analysis</h3>
+<p>Recorded marks and attendance summaries by subject.</p>
+<div id="analysisTable"></div>
+<p class="note">These summaries describe entered records only. They are not predictions of future marks.</p>
+</div>
+</section>
+
+<section id="backup" class="page hidden">
+<div class="panel">
+<h3>Backup & Restore</h3>
+<p>Download a backup of the records stored in this browser, or restore a previous backup.</p>
+<p><button id="exportData">Download Backup</button></p>
+<label>Choose a backup JSON file</label><input type="file" id="importFile" accept=".json,application/json">
+<p><button id="importData">Restore Backup</button></p>
+<p class="note">Data is stored in this browser on this device. Export backups regularly. This prototype does not encrypt local records or synchronise devices.</p>
+</div>
+</section>
+</main>
+
+<script>
+const KEY = "collegePerformancePrototypeV1";
+let data = {students:[], subjects:[], records:[]};
+try {
+  const saved = localStorage.getItem(KEY);
+  if(saved) data = JSON.parse(saved);
+} catch(e) {
+  alert("Saved data could not be read. Please restore a backup if available.");
+}
+function persist(){
+  localStorage.setItem(KEY, JSON.stringify(data));
+  render();
+}
+function clean(value){return String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function showPage(id){
+  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("hidden",p.id!==id));
+  document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+  render();
+}
+document.querySelectorAll("#nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+document.getElementById("addStudent").addEventListener("click",()=>{
+  const id=document.getElementById("sid").value.trim();
+  const name=document.getElementById("sname").value.trim();
+  if(!id||!name){alert("Enter both student ID and name.");return;}
+  if(data.students.some(s=>s.id.toLowerCase()===id.toLowerCase())){alert("That student ID already exists.");return;}
+  data.students.push({id,name});
+  document.getElementById("sid").value="";
+  document.getElementById("sname").value="";
+  persist();
+});
+document.getElementById("addSubject").addEventListener("click",()=>{
+  const name=document.getElementById("subjectName").value.trim();
+  if(!name){alert("Enter a subject name.");return;}
+  if(data.subjects.some(s=>s.toLowerCase()===name.toLowerCase())){alert("That subject already exists.");return;}
+  data.subjects.push(name);
+  document.getElementById("subjectName").value="";
+  persist();
+});
+function readMark(id,max=null){
+  const raw=document.getElementById(id).value.trim();
+  if(raw==="")return null;
+  const value=Number(raw);
+  if(!Number.isFinite(value)||value<0||(max!==null&&value>max))throw new Error("Check the entered marks and maximum values.");
+  return value;
+}
+document.getElementById("saveMarks").addEventListener("click",()=>{
+  try{
+    const studentId=document.getElementById("markStudent").value;
+    const subject=document.getElementById("markSubject").value;
+    if(!studentId||!subject){alert("Add a student and a subject first.");return;}
+    const record={
+      studentId,subject,
+      t1:readMark("t1",30),
+      t2:readMark("t2",30),
+      assignment:readMark("assignment",10),
+      practical:readMark("practical"),
+      attendance:readMark("attendance",100)
+    };
+    const existing=data.records.findIndex(r=>r.studentId===studentId&&r.subject===subject);
+    if(existing>=0)data.records[existing]=record;
+    else data.records.push(record);
+    ["t1","t2","assignment","practical","attendance"].forEach(id=>document.getElementById(id).value="");
+    persist();
+    alert("Assessment record saved.");
+  }catch(e){alert(e.message||"Could not save the record.");}
+});
+function table(headers,rows){
+  if(!rows.length)return "<p>No records yet.</p>";
+  return '<div class="tablewrap"><table><thead><tr>'+headers.map(h=>"<th>"+clean(h)+"</th>").join("")+'</tr></thead><tbody>'+
+  rows.map(row=>"<tr>"+row.map(v=>"<td>"+clean(v??"")+"</td>").join("")+"</tr>").join("")+
+  "</tbody></table></div>";
+}
+function render(){
+  document.getElementById("studentCount").textContent=data.students.length;
+  document.getElementById("subjectCount").textContent=data.subjects.length;
+  document.getElementById("recordCount").textContent=data.records.length;
+  document.getElementById("studentTable").innerHTML=table(["Student ID","Name"],data.students.map(s=>[s.id,s.name]));
+  document.getElementById("subjectList").innerHTML=table(["Subject"],data.subjects.map(s=>[s]));
+  const studentSelect=document.getElementById("markStudent");
+  const subjectSelect=document.getElementById("markSubject");
+  const oldStudent=studentSelect.value, oldSubject=subjectSelect.value;
+  studentSelect.innerHTML='<option value="">Choose student</option>'+data.students.map(s=>'<option value="'+clean(s.id)+'">'+clean(s.id+" — "+s.name)+'</option>').join("");
+  subjectSelect.innerHTML='<option value="">Choose subject</option>'+data.subjects.map(s=>'<option value="'+clean(s)+'">'+clean(s)+'</option>').join("");
+  if(data.students.some(s=>s.id===oldStudent))studentSelect.value=oldStudent;
+  if(data.subjects.includes(oldSubject))subjectSelect.value=oldSubject;
+  const names=Object.fromEntries(data.students.map(s=>[s.id,s.name]));
+  document.getElementById("analysisTable").innerHTML=table(
+    ["Subject","Records","Average T1","Average T2","Average Assignment","Average Attendance"],
+    data.subjects.map(subject=>{
+      const rs=data.records.filter(r=>r.subject===subject);
+      const avg=key=>{
+        const vals=rs.map(r=>r[key]).filter(v=>v!==null&&v!==undefined&&v!=="");
+        return vals.length?(vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(1):"No data";
+      };
+      return [subject,rs.length,avg("t1"),avg("t2"),avg("assignment"),avg("attendance")+"%"];
+    })
+  );
+}
+document.getElementById("exportData").addEventListener("click",()=>{
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement("a");a.href=url;a.download="college_performance_backup.json";a.click();
+  URL.revokeObjectURL(url);
+});
+document.getElementById("importData").addEventListener("click",()=>{
+  const file=document.getElementById("importFile").files[0];
+  if(!file){alert("Choose a backup JSON file first.");return;}
+  const reader=new FileReader();
+  reader.onload=()=>{
+    try{
+      const imported=JSON.parse(reader.result);
+      if(!Array.isArray(imported.students)||!Array.isArray(imported.subjects)||!Array.isArray(imported.records))throw new Error();
+      if(!confirm("Restoring will replace the records currently stored in this browser. Continue?"))return;
+      data=imported;persist();alert("Backup restored.");
+    }catch(e){alert("This backup file is invalid.");}
+  };
+  reader.readAsText(file);
+});
+render();
+
+const CONFIG_KEY = "collegeAssessmentTypesV1";
+let assessmentTypes = [];
+try {
+  assessmentTypes = JSON.parse(localStorage.getItem(CONFIG_KEY) || "[]");
+} catch (e) {
+  assessmentTypes = [];
+}
+
+function renderAssessmentSetup() {
+  const select = document.getElementById("setupSubject");
+  if (!select) return;
+  const previous = select.value;
+  select.innerHTML = '<option value="">Choose subject</option>' +
+    data.subjects.map(s => '<option value="' + clean(s) + '">' + clean(s) + '</option>').join("");
+  if (data.subjects.includes(previous)) select.value = previous;
+  const chosen = select.value;
+  const items = assessmentTypes.filter(a => a.subject === chosen);
+  document.getElementById("assessmentList").innerHTML = items.length
+    ? table(["Assessment", "Maximum Marks"], items.map(a => [a.name, a.max]))
+    : "<p>No assessment types configured for this subject yet.</p>";
+}
+
+document.getElementById("setupSubject").addEventListener("change", renderAssessmentSetup);
+document.getElementById("addAssessment").addEventListener("click", () => {
+  const subject = document.getElementById("setupSubject").value;
+  const name = document.getElementById("assessmentName").value.trim();
+  const max = Number(document.getElementById("assessmentMax").value);
+
+  if (!subject || !name || !Number.isFinite(max) || max <= 0) {
+    alert("Choose a subject and enter an assessment name and a positive maximum mark.");
+    return;
+  }
+  if (assessmentTypes.some(a => a.subject === subject &&
+      a.name.toLowerCase() === name.toLowerCase())) {
+    alert("That assessment already exists for this subject.");
+    return;
+  }
+
+  assessmentTypes.push({subject, name, max});
+  localStorage.setItem(CONFIG_KEY, JSON.stringify(assessmentTypes));
+  document.getElementById("assessmentName").value = "";
+  document.getElementById("assessmentMax").value = "";
+  renderAssessmentSetup();
+  alert("Assessment type added.");
+});
+
+const originalRender = render;
+render = function() {
+  originalRender();
+  renderAssessmentSetup();
+};
+
+</script>
+</body>
+</html>
